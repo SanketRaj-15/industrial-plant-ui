@@ -1,0 +1,65 @@
+:root {
+
+  /* =========================================
+     MAIN COLORS
+  ========================================= */
+
+  --background-color: #0a0a0a;
+
+  --secondary-background: #151515;
+
+  --card-background: rgba(255,255,255,0.05);
+
+  --primary-color: #ff6b00;
+
+  --primary-hover: #ff8533;
+
+  --text-color: #ffffff;
+
+  --secondary-text: #bdbdbd;
+
+  --border-color: rgba(255,255,255,0.08);
+
+  /* =========================================
+     GLOW EFFECTS
+  ========================================= */
+
+  --orange-glow:
+    0px 0px 10px rgba(255,107,0,0.7),
+    0px 0px 20px rgba(255,107,0,0.5),
+    0px 0px 40px rgba(255,107,0,0.3);
+
+  /* =========================================
+     FONT SIZES
+  ========================================= */
+
+  --heading-xl: 72px;
+
+  --heading-large: 52px;
+
+  --heading-medium: 36px;
+
+  --heading-small: 24px;
+
+  --text-large: 20px;
+
+  --text-medium: 16px;
+
+  --text-small: 14px;
+
+  /* =========================================
+     BORDER RADIUS
+  ========================================= */
+
+  --radius-small: 10px;
+
+  --radius-medium: 20px;
+
+  --radius-large: 40px;
+
+  /* =========================================
+     TRANSITIONS
+  ========================================= */
+
+  --transition-speed: 0.3s;
+}
